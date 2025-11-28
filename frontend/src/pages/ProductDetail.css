@@ -1,0 +1,401 @@
+/* ==========================================
+   FILE: frontend/src/pages/ProductDetail.css
+   CREATE THIS NEW FILE
+   ========================================== */
+
+.product-detail-container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 15px;
+}
+
+.back-btn {
+  background: white;
+  border: 1px solid #e5e7eb;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 15px;
+  font-size: 14px;
+  color: #374151;
+}
+
+.back-btn:hover {
+  background: #f9fafb;
+}
+
+/* Image Section */
+.pd-image-section {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 15px;
+}
+
+.pd-main-image {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  background: #f9fafb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pd-main-image img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.pd-no-image {
+  color: #9ca3af;
+  font-size: 18px;
+}
+
+.pd-image-count {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  background: rgba(0, 0, 0, 0.6);
+  color: white;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.pd-thumbnails {
+  display: flex;
+  gap: 10px;
+  padding: 10px;
+  overflow-x: auto;
+}
+
+.pd-thumbnails img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.pd-thumbnails img.active {
+  border-color: #3b82f6;
+}
+
+/* Product Info */
+.pd-info-section {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.pd-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1f2937;
+  margin: 0 0 10px 0;
+  line-height: 1.4;
+}
+
+.pd-meta {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+.pd-rating {
+  color: #f59e0b;
+}
+
+.pd-sold {
+  color: #6b7280;
+}
+
+.pd-price-section {
+  margin: 15px 0;
+}
+
+.pd-price {
+  font-size: 32px;
+  font-weight: bold;
+  color: #ef4444;
+}
+
+.pd-stock-info {
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.stock-high {
+  color: #10b981;
+  font-weight: 600;
+}
+
+.stock-low {
+  color: #f59e0b;
+  font-weight: 600;
+}
+
+.stock-out {
+  color: #ef4444;
+  font-weight: 600;
+}
+
+.pd-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.pd-add-cart,
+.pd-buy-now {
+  padding: 14px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.pd-add-cart {
+  background: #ff6b35;
+  color: white;
+}
+
+.pd-add-cart:hover {
+  background: #e55a2b;
+}
+
+.pd-buy-now {
+  background: #10b981;
+  color: white;
+}
+
+.pd-buy-now:hover {
+  background: #059669;
+}
+
+/* Tabs */
+.pd-tabs {
+  display: flex;
+  background: white;
+  border-radius: 12px;
+  overflow-x: auto;
+  margin-bottom: 15px;
+}
+
+.pd-tabs button {
+  flex: 1;
+  padding: 15px;
+  border: none;
+  background: none;
+  font-size: 14px;
+  font-weight: 500;
+  color: #6b7280;
+  cursor: pointer;
+  white-space: nowrap;
+  border-bottom: 3px solid transparent;
+}
+
+.pd-tabs button.active {
+  color: #ff6b35;
+  border-bottom-color: #ff6b35;
+}
+
+/* Tab Content */
+.pd-tab-content {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.pd-section {
+  margin-bottom: 25px;
+}
+
+.pd-section h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1f2937;
+  margin: 0 0 15px 0;
+}
+
+/* Buyer Gallery */
+.buyer-gallery {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+.buyer-gallery img {
+  width: 100%;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Company Info */
+.pd-company-info {
+  background: #f9fafb;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+/* Reviews */
+.pd-reviews-section {
+  padding-top: 10px;
+}
+
+.review-card {
+  border-bottom: 1px solid #e5e7eb;
+  padding: 15px 0;
+}
+
+.review-card:last-child {
+  border-bottom: none;
+}
+
+.review-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.review-rating {
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.review-date {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.review-comment {
+  color: #374151;
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 10px 0;
+}
+
+.review-images {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.review-images img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* Product Details */
+.pd-details-section {
+  padding-top: 10px;
+}
+
+.detail-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid #f3f4f6;
+  font-size: 14px;
+}
+
+.detail-item:last-child {
+  border-bottom: none;
+}
+
+.detail-label {
+  color: #6b7280;
+  font-weight: 500;
+}
+
+/* Questions */
+.pd-questions-section {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.pd-questions-section h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0 0 15px 0;
+}
+
+.question-card {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 10px;
+}
+
+.question-text {
+  font-size: 14px;
+  color: #1f2937;
+  margin-bottom: 8px;
+}
+
+.answer-text {
+  font-size: 14px;
+  color: #059669;
+  background: #f0fdf4;
+  padding: 10px;
+  border-radius: 6px;
+  margin-top: 8px;
+}
+
+.question-meta {
+  font-size: 12px;
+  color: #6b7280;
+  margin-top: 8px;
+}
+
+/* Recommendations */
+.pd-recommendations .product-grid {
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.pd-recommendations .product-card {
+  cursor: pointer;
+}
+
+.pd-recommendations .product-card h4 {
+  font-size: 14px;
+  margin: 8px 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .product-detail-container {
+    padding: 10px;
+  }
+
+  .pd-main-image {
+    height: 300px;
+  }
+
+  .pd-title {
+    font-size: 16px;
+  }
+
+  .pd-price {
+    font-size: 28px;
+  }
+
+  .buyer-gallery {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
